@@ -1,0 +1,7 @@
+node_modules/
+.qa/
+*.log
+/*.docx
+/download*.jpg
+/PAPER_SHOP.zip
+/assets/contact-sheet.jpg

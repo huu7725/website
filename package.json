@@ -1,0 +1,7 @@
+{
+  "name": "paper-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website học phần PAPER SHOP – Nhóm 3",
+  "scripts": {"start": "node server.cjs", "check": "node --check app.js && node --check products.js && node --check server.cjs"}
+}
